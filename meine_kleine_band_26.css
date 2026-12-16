@@ -1,0 +1,154 @@
+#fundament{        
+    position: absolute;
+    display:flex;
+    flex-direction: column; 
+    height:100%;
+    width: 100% ;
+    justify-content: center;
+    align-items: center;
+    color: #e8eefc;
+    padding: 10px;
+    border: 3px solid white;
+    background-color: rgba(0, 0, 0, 0.5) ;
+    isolation: isolate;
+    } 
+     
+    #fundament::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        background-image: url('Carina_Roman_2000_bearbeitet.jpg');
+        background-size: cover;
+        background-position: center;
+        opacity: 0;
+        transition: opacity 1.5s ease;
+        }
+
+    #fundament:hover::before {
+        opacity: 1;
+        }
+
+#uberschrift{
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    margin: 20px 0;
+}
+#button-container{
+    display:grid;
+    grid-template-columns: 300px 300px;
+    grid-template-rows: 30px 30px 30px 30px 30px;
+    background-color:rgb(105, 105, 239); 
+    width: 630px;
+    height: 240px;
+    border: 3px solid white;
+    border-radius: 30px;
+    align-items: center; 
+    justify-content: center;
+    
+    padding: 2px;
+}
+button{
+    background-color:rgb(64, 64, 224);
+    color: white;
+    height: 24px;
+    width: 300px;
+    border: 2px solid white;
+    border-radius: 10px;
+    cursor: pointer;
+    text-align: center;
+    font-size: auto;
+}
+
+/* Audio-Container */
+.audio-container {
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+    padding: 10px;;  /* Added extra padding for better spacing */
+    width: 600px;
+    height: 100px;
+    justify-content: center; 
+    border: 3px solid white;
+    border-radius: 30px;
+    background-color: rgb(118, 118, 239);
+}
+
+audio {
+    width: 520px;
+    height: 50px;
+}
+
+
+
+
+/* 
+.video-container {
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 10px;
+    padding: 20px; 
+    width: 600px;
+    height: 300px;
+     align-content: center; 
+    border: 3px solid white;
+     border-radius: 30px;
+    background-color: rgb(118, 118, 239);
+
+    }
+
+video {
+   /* margin: 20px; */
+    /* padding: 10px; */
+    width:   520px;
+     height: 250px;
+    /* object-fit: cover; Video füllt den Container schön aus */ 
+    /* box-shadow:white  15px 15px; */
+} */
+
+
+/* .video-container::before {
+    content: 'Inovation Nr. 3';
+    position:static; 
+    top: 10px;
+    left: 10px;
+    background-color: red;
+    color: white;
+    padding: 5px 12px;
+    font-weight: bold;
+    font-family: sans-serif;
+    z-index: 10; /* Es muss über dem Video liegen 
+    border-radius: 4px;
+    pointer-events: none; /* Man kann durch das Label hindurchklicken */
+
+
+/* Optional: Die Standard-Controls ausblenden, falls gewünscht */
+/* Aber Vorsicht: Ohne Controls kann der User nicht starten! */
+/*
+video::-webkit-media-controls {
+    display: none !important;
+}
+*/
+
+button:hover{
+    background-color: #010d01;
+}
+/* button:active{
+    background-color: #e3eae3;
+} */
+/*Schieberegler  /////////////////////////////////*/
+input[type="range"] {
+    /* writing-mode:vertical-lr; */
+    width: 300px;
+    height: 50%;
+   background-color: rgb(3, 3, 68);
+    /* margin-top: 20px; */
+}
+#schieberegler1 {
+    accent-color: rgb(165, 165, 225);
+
+}
+
